@@ -1,0 +1,2860 @@
+{
+  "gene_specific_external_refs": {
+    "SPBC8D2.04": [
+      {
+        "external_id": "ma-dm-hisrep-001",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and CDC45",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-002",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB2"
+      },
+      {
+        "external_id": "ma-dm-hisrep-003",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB4",
+        "external_id": "ma-dm-hisrep-004"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPOE",
+        "external_id": "ma-dm-hisrep-005",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-006",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCL1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM10",
+        "external_id": "ma-dm-hisrep-007",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-008",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM3",
+        "external_id": "ma-dm-hisrep-009"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-010",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM4"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM5",
+        "external_id": "ma-dm-hisrep-011"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-012",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM6"
+      },
+      {
+        "external_id": "ma-dm-hisrep-013",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM7",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MRC1",
+        "external_id": "ma-dm-hisrep-014",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PCNA",
+        "external_id": "ma-dm-hisrep-015",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-016",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POB3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-017",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL12",
+        "external_id": "ma-dm-hisrep-018"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI1",
+        "external_id": "ma-dm-hisrep-019",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-020",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF1",
+        "external_id": "ma-dm-hisrep-021"
+      },
+      {
+        "external_id": "ma-dm-hisrep-022",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-023",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-024",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA2",
+        "external_id": "ma-dm-hisrep-025"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA3",
+        "external_id": "ma-dm-hisrep-026"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SLD5",
+        "external_id": "ma-dm-hisrep-027",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SPT16",
+        "external_id": "ma-dm-hisrep-028"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI1",
+        "external_id": "ma-dm-hisrep-029",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI3",
+        "external_id": "ma-dm-hisrep-030",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-181",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-182",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-183",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain and H3.1-H4_tetramer"
+      },
+      {
+        "external_id": "ma-dm-hisrep-192",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MCM2_NTE and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-193",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POL1_NTE and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-194",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Dpb3-Dpb4 and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-255",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(1-198)-Spt16-DD-MD-H3.1-H4 tetramer"
+      },
+      {
+        "external_id": "ma-dm-hisrep-256",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(496-900)-Spt16-withoutCTE-H3.1-H4 tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Spt16-DDMD-H3.1-H4 tetramer (LG1 site)",
+        "external_id": "ma-dm-hisrep-258",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-260",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Pol1-NTE-H3.1-H4 tetramer-Spt16-MD-Mcl1-CTD (LG2 site)"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Cdc45-Mcm2-NTD (D site - Mrc1)",
+        "external_id": "ma-dm-hisrep-263"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Mcm2-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-264",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-265",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Pol1-H3.1-H4 tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-266",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Dpb3-Dpb4-H3.1-H4 tetramer"
+      }
+    ],
+    "SPBP8B7.19": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SPT16",
+        "external_id": "ma-dm-hisrep-028",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SPT16",
+        "external_id": "ma-dm-hisrep-058"
+      },
+      {
+        "external_id": "ma-dm-hisrep-196",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and CDC45",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPB2",
+        "external_id": "ma-dm-hisrep-197",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPB3",
+        "external_id": "ma-dm-hisrep-198",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPB4",
+        "external_id": "ma-dm-hisrep-199"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPOA2",
+        "external_id": "ma-dm-hisrep-200"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPOE",
+        "external_id": "ma-dm-hisrep-201",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-202",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPOLA"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCL1",
+        "external_id": "ma-dm-hisrep-203",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-204",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM10"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-205",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM3",
+        "external_id": "ma-dm-hisrep-206"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-207",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM4"
+      },
+      {
+        "external_id": "ma-dm-hisrep-208",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM5",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM6",
+        "external_id": "ma-dm-hisrep-209"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM7",
+        "external_id": "ma-dm-hisrep-210",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-211",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MRC1"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PCNA",
+        "external_id": "ma-dm-hisrep-212",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and POB3",
+        "external_id": "ma-dm-hisrep-213",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-214",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PRI1"
+      },
+      {
+        "external_id": "ma-dm-hisrep-215",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PRI2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-216",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PSF1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PSF2",
+        "external_id": "ma-dm-hisrep-217"
+      },
+      {
+        "external_id": "ma-dm-hisrep-218",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PSF3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and RFA1",
+        "external_id": "ma-dm-hisrep-219"
+      },
+      {
+        "external_id": "ma-dm-hisrep-220",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and RFA2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-221",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and RFA3"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and SLD5",
+        "external_id": "ma-dm-hisrep-222",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and SPT16",
+        "external_id": "ma-dm-hisrep-223"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and SWI1",
+        "external_id": "ma-dm-hisrep-224"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and SWI3",
+        "external_id": "ma-dm-hisrep-225",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-255",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(1-198)-Spt16-DD-MD-H3.1-H4 tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(496-900)-Spt16-withoutCTE-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-256"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-258",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Spt16-DDMD-H3.1-H4 tetramer (LG1 site)"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Pol1-NTE-H3.1-H4 tetramer-Spt16-MD-Mcl1-CTD (LG2 site)",
+        "external_id": "ma-dm-hisrep-260",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPAC1834.04": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and CDC45",
+        "external_id": "ma-dm-hisrep-001",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-002",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB3",
+        "external_id": "ma-dm-hisrep-003",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB4",
+        "external_id": "ma-dm-hisrep-004",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-005",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPOE"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-006",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCL1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM10",
+        "external_id": "ma-dm-hisrep-007"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM2",
+        "external_id": "ma-dm-hisrep-008",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM3",
+        "external_id": "ma-dm-hisrep-009"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM4",
+        "external_id": "ma-dm-hisrep-010",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-011",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM5",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-012",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM6",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM7",
+        "external_id": "ma-dm-hisrep-013",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MRC1",
+        "external_id": "ma-dm-hisrep-014",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PCNA",
+        "external_id": "ma-dm-hisrep-015",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POB3",
+        "external_id": "ma-dm-hisrep-016"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-017",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL1"
+      },
+      {
+        "external_id": "ma-dm-hisrep-018",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL12",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-019",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-020",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-021",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF1"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF2",
+        "external_id": "ma-dm-hisrep-022",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF3",
+        "external_id": "ma-dm-hisrep-023",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA1",
+        "external_id": "ma-dm-hisrep-024"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-025",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-026",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-027",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SLD5"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SPT16",
+        "external_id": "ma-dm-hisrep-028",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI1",
+        "external_id": "ma-dm-hisrep-029",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI3",
+        "external_id": "ma-dm-hisrep-030"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-181",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-182",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-183",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-192",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MCM2_NTE and H3.1-H4_tetramer"
+      },
+      {
+        "external_id": "ma-dm-hisrep-193",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POL1_NTE and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-194",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Dpb3-Dpb4 and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-255",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(1-198)-Spt16-DD-MD-H3.1-H4 tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-256",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(496-900)-Spt16-withoutCTE-H3.1-H4 tetramer"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Spt16-DDMD-H3.1-H4 tetramer (LG1 site)",
+        "external_id": "ma-dm-hisrep-258",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Pol1-NTE-H3.1-H4 tetramer-Spt16-MD-Mcl1-CTD (LG2 site)",
+        "external_id": "ma-dm-hisrep-260",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-263",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Cdc45-Mcm2-NTD (D site - Mrc1)"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Mcm2-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-264"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Pol1-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-265"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Dpb3-Dpb4-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-266"
+      }
+    ],
+    "SPBC4.04c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-008",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM2"
+      },
+      {
+        "external_id": "ma-dm-hisrep-038",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MCM2_NTE and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-192"
+      },
+      {
+        "external_id": "ma-dm-hisrep-205",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-235",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM2"
+      },
+      {
+        "external_id": "ma-dm-hisrep-257",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Mrc1-NTE",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Spt16-DDMD-H3.1-H4 tetramer (LG1 site)",
+        "external_id": "ma-dm-hisrep-258",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-263",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Cdc45-Mcm2-NTD (D site - Mrc1)",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-264",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Mcm2-H3.1-H4 tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-267",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-Nterm-Mcm2-NTD-Mcm6-NTD-Swi1-NTD",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBC609.05": [
+      {
+        "external_id": "ma-dm-hisrep-016",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POB3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POB3",
+        "external_id": "ma-dm-hisrep-046"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and POB3",
+        "external_id": "ma-dm-hisrep-213",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-226",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and CDC45"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPB2",
+        "external_id": "ma-dm-hisrep-227",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPB3",
+        "external_id": "ma-dm-hisrep-228",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-229",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPB4",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-230",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPOA2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-231",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPOE"
+      },
+      {
+        "external_id": "ma-dm-hisrep-232",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPOLA",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCL1",
+        "external_id": "ma-dm-hisrep-233"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM10",
+        "external_id": "ma-dm-hisrep-234",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-235",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM3",
+        "external_id": "ma-dm-hisrep-236"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM4",
+        "external_id": "ma-dm-hisrep-237"
+      },
+      {
+        "external_id": "ma-dm-hisrep-238",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM5",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM6",
+        "external_id": "ma-dm-hisrep-239"
+      },
+      {
+        "external_id": "ma-dm-hisrep-240",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM7",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MRC1",
+        "external_id": "ma-dm-hisrep-241"
+      },
+      {
+        "external_id": "ma-dm-hisrep-242",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PCNA",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-243",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and POB3"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PRI1",
+        "external_id": "ma-dm-hisrep-244",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PRI2",
+        "external_id": "ma-dm-hisrep-245",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-246",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PSF1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-247",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PSF2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-248",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PSF3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and RFA1",
+        "external_id": "ma-dm-hisrep-249"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and RFA2",
+        "external_id": "ma-dm-hisrep-250"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and RFA3",
+        "external_id": "ma-dm-hisrep-251",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-252",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and SLD5"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-253",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and SWI1"
+      },
+      {
+        "external_id": "ma-dm-hisrep-254",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and SWI3",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPAC6B12.10c": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI1",
+        "external_id": "ma-dm-hisrep-019",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI1",
+        "external_id": "ma-dm-hisrep-049",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PRI1",
+        "external_id": "ma-dm-hisrep-214"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PRI1",
+        "external_id": "ma-dm-hisrep-244"
+      }
+    ],
+    "SPBC1105.17": [
+      {
+        "external_id": "ma-dm-hisrep-031",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and CDC45",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB2",
+        "external_id": "ma-dm-hisrep-032",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-033",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB4",
+        "external_id": "ma-dm-hisrep-034"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPOE",
+        "external_id": "ma-dm-hisrep-035",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCL1",
+        "external_id": "ma-dm-hisrep-036",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-037",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM10",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM2",
+        "external_id": "ma-dm-hisrep-038",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM3",
+        "external_id": "ma-dm-hisrep-039",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-040",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM4",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-041",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM5"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-042",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM6"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM7",
+        "external_id": "ma-dm-hisrep-043",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MRC1",
+        "external_id": "ma-dm-hisrep-044",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PCNA",
+        "external_id": "ma-dm-hisrep-045"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POB3",
+        "external_id": "ma-dm-hisrep-046",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL1",
+        "external_id": "ma-dm-hisrep-047"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL12",
+        "external_id": "ma-dm-hisrep-048",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-049",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI1"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI2",
+        "external_id": "ma-dm-hisrep-050",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF1",
+        "external_id": "ma-dm-hisrep-051"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF2",
+        "external_id": "ma-dm-hisrep-052"
+      },
+      {
+        "external_id": "ma-dm-hisrep-053",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-054",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA1"
+      },
+      {
+        "external_id": "ma-dm-hisrep-055",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-056",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-057",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SLD5",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-058",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SPT16"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI1",
+        "external_id": "ma-dm-hisrep-059",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-060",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI3"
+      }
+    ],
+    "SPCC16C4.22": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB3",
+        "external_id": "ma-dm-hisrep-003",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB3",
+        "external_id": "ma-dm-hisrep-033",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-194",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Dpb3-Dpb4 and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-198",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPB3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPB3",
+        "external_id": "ma-dm-hisrep-228"
+      },
+      {
+        "external_id": "ma-dm-hisrep-266",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Dpb3-Dpb4-H3.1-H4 tetramer",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPCC23B6.05c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-026",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-056",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA3"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and RFA3",
+        "external_id": "ma-dm-hisrep-221",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-251",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and RFA3",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBC1347.10": [
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM10",
+        "external_id": "ma-dm-hisrep-007"
+      },
+      {
+        "external_id": "ma-dm-hisrep-037",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM10",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM10",
+        "external_id": "ma-dm-hisrep-204"
+      },
+      {
+        "external_id": "ma-dm-hisrep-234",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM10",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBC3D6.09": [
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB4",
+        "external_id": "ma-dm-hisrep-004"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB4",
+        "external_id": "ma-dm-hisrep-034",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-194",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Dpb3-Dpb4 and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-199",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPB4"
+      },
+      {
+        "external_id": "ma-dm-hisrep-229",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPB4",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-266",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Dpb3-Dpb4-H3.1-H4 tetramer"
+      }
+    ],
+    "SPBC30D10.04": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI3",
+        "external_id": "ma-dm-hisrep-030",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-060",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-225",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and SWI3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and SWI3",
+        "external_id": "ma-dm-hisrep-254",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBC8D2.03c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and CDC45",
+        "external_id": "ma-dm-hisrep-001"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-002",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-003",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-004",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB4"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPOE",
+        "external_id": "ma-dm-hisrep-005"
+      },
+      {
+        "external_id": "ma-dm-hisrep-006",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCL1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM10",
+        "external_id": "ma-dm-hisrep-007",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-008",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM3",
+        "external_id": "ma-dm-hisrep-009",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM4",
+        "external_id": "ma-dm-hisrep-010",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-011",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM5"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM6",
+        "external_id": "ma-dm-hisrep-012",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-013",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM7"
+      },
+      {
+        "external_id": "ma-dm-hisrep-014",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MRC1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PCNA",
+        "external_id": "ma-dm-hisrep-015"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POB3",
+        "external_id": "ma-dm-hisrep-016",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-017",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL1"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL12",
+        "external_id": "ma-dm-hisrep-018",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI1",
+        "external_id": "ma-dm-hisrep-019"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI2",
+        "external_id": "ma-dm-hisrep-020",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF1",
+        "external_id": "ma-dm-hisrep-021",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-022",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-023",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF3"
+      },
+      {
+        "external_id": "ma-dm-hisrep-024",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA2",
+        "external_id": "ma-dm-hisrep-025",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA3",
+        "external_id": "ma-dm-hisrep-026"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-027",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SLD5"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-028",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SPT16"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI1",
+        "external_id": "ma-dm-hisrep-029"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-030",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI3"
+      },
+      {
+        "external_id": "ma-dm-hisrep-031",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and CDC45",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB2",
+        "external_id": "ma-dm-hisrep-032"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB3",
+        "external_id": "ma-dm-hisrep-033"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB4",
+        "external_id": "ma-dm-hisrep-034",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-035",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPOE"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-036",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCL1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-037",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM10"
+      },
+      {
+        "external_id": "ma-dm-hisrep-038",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-039",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-040",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM4"
+      },
+      {
+        "external_id": "ma-dm-hisrep-041",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM5",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM6",
+        "external_id": "ma-dm-hisrep-042",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM7",
+        "external_id": "ma-dm-hisrep-043"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MRC1",
+        "external_id": "ma-dm-hisrep-044"
+      },
+      {
+        "external_id": "ma-dm-hisrep-045",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PCNA",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-046",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POB3"
+      },
+      {
+        "external_id": "ma-dm-hisrep-047",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-048",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL12"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI1",
+        "external_id": "ma-dm-hisrep-049",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-050",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-051",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-052",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-053",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF3"
+      },
+      {
+        "external_id": "ma-dm-hisrep-054",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-055",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA3",
+        "external_id": "ma-dm-hisrep-056"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-057",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SLD5"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SPT16",
+        "external_id": "ma-dm-hisrep-058",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI1",
+        "external_id": "ma-dm-hisrep-059"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI3",
+        "external_id": "ma-dm-hisrep-060"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-181",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-182",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-183",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain and H3.1-H4_tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MCM2_NTE and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-192"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-193",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POL1_NTE and H3.1-H4_tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Dpb3-Dpb4 and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-194"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(1-198)-Spt16-DD-MD-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-255"
+      },
+      {
+        "external_id": "ma-dm-hisrep-256",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(496-900)-Spt16-withoutCTE-H3.1-H4 tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Spt16-DDMD-H3.1-H4 tetramer (LG1 site)",
+        "external_id": "ma-dm-hisrep-258",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-260",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Pol1-NTE-H3.1-H4 tetramer-Spt16-MD-Mcl1-CTD (LG2 site)",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-263",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Cdc45-Mcm2-NTD (D site - Mrc1)",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Mcm2-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-264"
+      },
+      {
+        "external_id": "ma-dm-hisrep-265",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Pol1-H3.1-H4 tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Dpb3-Dpb4-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-266"
+      }
+    ],
+    "SPBP8B7.14c": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB2",
+        "external_id": "ma-dm-hisrep-002",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-032",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB2"
+      },
+      {
+        "external_id": "ma-dm-hisrep-197",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPB2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPB2",
+        "external_id": "ma-dm-hisrep-227"
+      },
+      {
+        "external_id": "ma-dm-hisrep-268",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-Cterm-Pol2-Cterm-Dpb2",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBC660.13c": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA1",
+        "external_id": "ma-dm-hisrep-024",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA1",
+        "external_id": "ma-dm-hisrep-054",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and RFA1",
+        "external_id": "ma-dm-hisrep-219",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-249",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and RFA1",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBC211.04c": [
+      {
+        "external_id": "ma-dm-hisrep-012",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM6",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM6",
+        "external_id": "ma-dm-hisrep-042",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM6",
+        "external_id": "ma-dm-hisrep-209",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-239",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM6"
+      },
+      {
+        "external_id": "ma-dm-hisrep-267",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-Nterm-Mcm2-NTD-Mcm6-NTD-Swi1-NTD",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBC25D12.03c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM7",
+        "external_id": "ma-dm-hisrep-013"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM7",
+        "external_id": "ma-dm-hisrep-043"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM7",
+        "external_id": "ma-dm-hisrep-210",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM7",
+        "external_id": "ma-dm-hisrep-240"
+      }
+    ],
+    "SPCC622.09": [
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-195",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain and H2A-H2B dimer"
+      }
+    ],
+    "SPBC16D10.09": [
+      {
+        "external_id": "ma-dm-hisrep-015",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PCNA",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PCNA",
+        "external_id": "ma-dm-hisrep-045",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PCNA",
+        "external_id": "ma-dm-hisrep-212"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-242",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PCNA"
+      }
+    ],
+    "SPCC1682.02c": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM3",
+        "external_id": "ma-dm-hisrep-009",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-039",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM3",
+        "external_id": "ma-dm-hisrep-206"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM3",
+        "external_id": "ma-dm-hisrep-236",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPCC16A11.17": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM4",
+        "external_id": "ma-dm-hisrep-010",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-040",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM4"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-207",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM4"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM4",
+        "external_id": "ma-dm-hisrep-237",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBC725.13c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF2",
+        "external_id": "ma-dm-hisrep-022"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF2",
+        "external_id": "ma-dm-hisrep-052"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PSF2",
+        "external_id": "ma-dm-hisrep-217",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PSF2",
+        "external_id": "ma-dm-hisrep-247",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPAPB1E7.02c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-006",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCL1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-036",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCL1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCL1",
+        "external_id": "ma-dm-hisrep-203"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-233",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCL1"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Pol1-NTE-H3.1-H4 tetramer-Spt16-MD-Mcl1-CTD (LG2 site)",
+        "external_id": "ma-dm-hisrep-260",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPAC17D4.02": [
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and CDC45",
+        "external_id": "ma-dm-hisrep-001"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-031",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and CDC45"
+      },
+      {
+        "external_id": "ma-dm-hisrep-196",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and CDC45",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-226",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and CDC45",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-263",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Cdc45-Mcm2-NTD (D site - Mrc1)",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPCC553.09c": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL12",
+        "external_id": "ma-dm-hisrep-018",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-048",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL12"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-200",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPOA2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPOA2",
+        "external_id": "ma-dm-hisrep-230"
+      }
+    ],
+    "SPCC622.08c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-195",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain and H2A-H2B dimer"
+      }
+    ],
+    "SPAC1834.03c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-001",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and CDC45"
+      },
+      {
+        "external_id": "ma-dm-hisrep-002",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB3",
+        "external_id": "ma-dm-hisrep-003",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-004",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB4",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-005",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPOE",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-006",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCL1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-007",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM10"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-008",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM2"
+      },
+      {
+        "external_id": "ma-dm-hisrep-009",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM4",
+        "external_id": "ma-dm-hisrep-010",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM5",
+        "external_id": "ma-dm-hisrep-011"
+      },
+      {
+        "external_id": "ma-dm-hisrep-012",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM6",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-013",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM7",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MRC1",
+        "external_id": "ma-dm-hisrep-014",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-015",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PCNA",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-016",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POB3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL1",
+        "external_id": "ma-dm-hisrep-017",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL12",
+        "external_id": "ma-dm-hisrep-018"
+      },
+      {
+        "external_id": "ma-dm-hisrep-019",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI2",
+        "external_id": "ma-dm-hisrep-020",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF1",
+        "external_id": "ma-dm-hisrep-021",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF2",
+        "external_id": "ma-dm-hisrep-022"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-023",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA1",
+        "external_id": "ma-dm-hisrep-024"
+      },
+      {
+        "external_id": "ma-dm-hisrep-025",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-026",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-027",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SLD5",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-028",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SPT16",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-029",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-030",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-031",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and CDC45"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB2",
+        "external_id": "ma-dm-hisrep-032"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB3",
+        "external_id": "ma-dm-hisrep-033"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-034",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB4"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPOE",
+        "external_id": "ma-dm-hisrep-035"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCL1",
+        "external_id": "ma-dm-hisrep-036"
+      },
+      {
+        "external_id": "ma-dm-hisrep-037",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM10",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM2",
+        "external_id": "ma-dm-hisrep-038"
+      },
+      {
+        "external_id": "ma-dm-hisrep-039",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM4",
+        "external_id": "ma-dm-hisrep-040"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM5",
+        "external_id": "ma-dm-hisrep-041"
+      },
+      {
+        "external_id": "ma-dm-hisrep-042",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM6",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM7",
+        "external_id": "ma-dm-hisrep-043",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MRC1",
+        "external_id": "ma-dm-hisrep-044"
+      },
+      {
+        "external_id": "ma-dm-hisrep-045",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PCNA",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POB3",
+        "external_id": "ma-dm-hisrep-046",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL1",
+        "external_id": "ma-dm-hisrep-047",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-048",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL12"
+      },
+      {
+        "external_id": "ma-dm-hisrep-049",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-050",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-051",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF1"
+      },
+      {
+        "external_id": "ma-dm-hisrep-052",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF3",
+        "external_id": "ma-dm-hisrep-053",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA1",
+        "external_id": "ma-dm-hisrep-054",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-055",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA2"
+      },
+      {
+        "external_id": "ma-dm-hisrep-056",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-057",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SLD5",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SPT16",
+        "external_id": "ma-dm-hisrep-058"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-059",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI1"
+      },
+      {
+        "external_id": "ma-dm-hisrep-060",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-181",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-182"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-183",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain and H3.1-H4_tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MCM2_NTE and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-192"
+      },
+      {
+        "external_id": "ma-dm-hisrep-193",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POL1_NTE and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-194",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Dpb3-Dpb4 and H3.1-H4_tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-255",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(1-198)-Spt16-DD-MD-H3.1-H4 tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-256",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(496-900)-Spt16-withoutCTE-H3.1-H4 tetramer"
+      },
+      {
+        "external_id": "ma-dm-hisrep-258",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Spt16-DDMD-H3.1-H4 tetramer (LG1 site)",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-260",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Pol1-NTE-H3.1-H4 tetramer-Spt16-MD-Mcl1-CTD (LG2 site)"
+      },
+      {
+        "external_id": "ma-dm-hisrep-263",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Cdc45-Mcm2-NTD (D site - Mrc1)",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-264",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Mcm2-H3.1-H4 tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-265",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Pol1-H3.1-H4 tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Dpb3-Dpb4-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-266"
+      }
+    ],
+    "SPBC25H2.13c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPOE",
+        "external_id": "ma-dm-hisrep-005"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPOE",
+        "external_id": "ma-dm-hisrep-035"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPOE",
+        "external_id": "ma-dm-hisrep-201",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-231",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPOE"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-Cterm-Pol2-Cterm-Dpb2",
+        "external_id": "ma-dm-hisrep-268",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPAC227.16c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF3",
+        "external_id": "ma-dm-hisrep-023"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-053",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-218",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PSF3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-248",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PSF3"
+      }
+    ],
+    "SPBP4H10.21c": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SLD5",
+        "external_id": "ma-dm-hisrep-027",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SLD5",
+        "external_id": "ma-dm-hisrep-057"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and SLD5",
+        "external_id": "ma-dm-hisrep-222",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and SLD5",
+        "external_id": "ma-dm-hisrep-252"
+      }
+    ],
+    "SPBC1105.12": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and CDC45",
+        "external_id": "ma-dm-hisrep-001",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB2",
+        "external_id": "ma-dm-hisrep-002"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-003",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB3"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPB4",
+        "external_id": "ma-dm-hisrep-004",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-005",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and DPOE"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCL1",
+        "external_id": "ma-dm-hisrep-006",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM10",
+        "external_id": "ma-dm-hisrep-007"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-008",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM2"
+      },
+      {
+        "external_id": "ma-dm-hisrep-009",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-010",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM4"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM5",
+        "external_id": "ma-dm-hisrep-011",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-012",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM6",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-013",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM7",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MRC1",
+        "external_id": "ma-dm-hisrep-014",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-015",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PCNA",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-016",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POB3"
+      },
+      {
+        "external_id": "ma-dm-hisrep-017",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-018",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL12",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI1",
+        "external_id": "ma-dm-hisrep-019"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI2",
+        "external_id": "ma-dm-hisrep-020",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-021",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF2",
+        "external_id": "ma-dm-hisrep-022"
+      },
+      {
+        "external_id": "ma-dm-hisrep-023",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA1",
+        "external_id": "ma-dm-hisrep-024",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-025",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-026",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA3"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SLD5",
+        "external_id": "ma-dm-hisrep-027"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-028",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SPT16"
+      },
+      {
+        "external_id": "ma-dm-hisrep-029",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI3",
+        "external_id": "ma-dm-hisrep-030",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and CDC45",
+        "external_id": "ma-dm-hisrep-031"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB2",
+        "external_id": "ma-dm-hisrep-032"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB3",
+        "external_id": "ma-dm-hisrep-033"
+      },
+      {
+        "external_id": "ma-dm-hisrep-034",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPB4",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and DPOE",
+        "external_id": "ma-dm-hisrep-035"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCL1",
+        "external_id": "ma-dm-hisrep-036",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM10",
+        "external_id": "ma-dm-hisrep-037",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM2",
+        "external_id": "ma-dm-hisrep-038",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM3",
+        "external_id": "ma-dm-hisrep-039",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-040",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM4",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM5",
+        "external_id": "ma-dm-hisrep-041"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM6",
+        "external_id": "ma-dm-hisrep-042",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-043",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM7"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MRC1",
+        "external_id": "ma-dm-hisrep-044"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PCNA",
+        "external_id": "ma-dm-hisrep-045",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-046",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POB3"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL1",
+        "external_id": "ma-dm-hisrep-047",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL12",
+        "external_id": "ma-dm-hisrep-048"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-049",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI2",
+        "external_id": "ma-dm-hisrep-050"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF1",
+        "external_id": "ma-dm-hisrep-051",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-052",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-053",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA1",
+        "external_id": "ma-dm-hisrep-054",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA2",
+        "external_id": "ma-dm-hisrep-055",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-056",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SLD5",
+        "external_id": "ma-dm-hisrep-057",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SPT16",
+        "external_id": "ma-dm-hisrep-058"
+      },
+      {
+        "external_id": "ma-dm-hisrep-059",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-060",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI3",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-181",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-182",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-183",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-192",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MCM2_NTE and H3.1-H4_tetramer"
+      },
+      {
+        "external_id": "ma-dm-hisrep-193",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POL1_NTE and H3.1-H4_tetramer",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Dpb3-Dpb4 and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-194"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(1-198)-Spt16-DD-MD-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-255",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(496-900)-Spt16-withoutCTE-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-256",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-258",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Spt16-DDMD-H3.1-H4 tetramer (LG1 site)"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Pol1-NTE-H3.1-H4 tetramer-Spt16-MD-Mcl1-CTD (LG2 site)",
+        "external_id": "ma-dm-hisrep-260"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Cdc45-Mcm2-NTD (D site - Mrc1)",
+        "external_id": "ma-dm-hisrep-263",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-264",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Mcm2-H3.1-H4 tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Pol1-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-265"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-266",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Dpb3-Dpb4-H3.1-H4 tetramer"
+      }
+    ],
+    "SPCC1753.01c": [
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and RFA2",
+        "external_id": "ma-dm-hisrep-025",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and RFA2",
+        "external_id": "ma-dm-hisrep-055",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-220",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and RFA2"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and RFA2",
+        "external_id": "ma-dm-hisrep-250",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPAC3H5.06c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-017",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and POL1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and POL1",
+        "external_id": "ma-dm-hisrep-047"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-193",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POL1_NTE and H3.1-H4_tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and DPOLA",
+        "external_id": "ma-dm-hisrep-202"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and DPOLA",
+        "external_id": "ma-dm-hisrep-232"
+      },
+      {
+        "external_id": "ma-dm-hisrep-260",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Pol1-NTE-H3.1-H4 tetramer-Spt16-MD-Mcl1-CTD (LG2 site)",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Pol1-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-265",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBP23A10.09": [
+      {
+        "external_id": "ma-dm-hisrep-021",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PSF1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-051",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PSF1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PSF1",
+        "external_id": "ma-dm-hisrep-216"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PSF1",
+        "external_id": "ma-dm-hisrep-246",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPBC17D11.06": [
+      {
+        "external_id": "ma-dm-hisrep-020",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and PRI2",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-050",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and PRI2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-215",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and PRI2"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-245",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and PRI2"
+      }
+    ],
+    "SPAC694.06c": [
+      {
+        "external_id": "ma-dm-hisrep-014",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MRC1",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-044",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MRC1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-181"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe MRC1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-182",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain and H3.1-H4_tetramer",
+        "external_id": "ma-dm-hisrep-183",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-195",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain and H2A-H2B dimer"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MRC1",
+        "external_id": "ma-dm-hisrep-211",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-241",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MRC1"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(1-198)-Spt16-DD-MD-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-255",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-256",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-(496-900)-Spt16-withoutCTE-H3.1-H4 tetramer"
+      },
+      {
+        "external_id": "ma-dm-hisrep-257",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Mrc1-NTE",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Cdc45-Mcm2-NTD (D site - Mrc1)",
+        "external_id": "ma-dm-hisrep-263"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-264",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Mcm2-H3.1-H4 tetramer"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Pol1-H3.1-H4 tetramer",
+        "external_id": "ma-dm-hisrep-265",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-266",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-like domain-Dpb3-Dpb4-H3.1-H4 tetramer"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-Nterm-Mcm2-NTD-Mcm6-NTD-Swi1-NTD",
+        "external_id": "ma-dm-hisrep-267"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-268",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-Cterm-Pol2-Cterm-Dpb2"
+      }
+    ],
+    "SPBC216.06c": [
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and SWI1",
+        "external_id": "ma-dm-hisrep-029"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-059",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and SWI1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-224",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and SWI1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-253",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and SWI1"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Mrc1-NTE",
+        "external_id": "ma-dm-hisrep-257"
+      },
+      {
+        "xref_config_key": "ModelArchive",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Swi1-Mcm2-NTE-Spt16-DDMD-H3.1-H4 tetramer (LG1 site)",
+        "external_id": "ma-dm-hisrep-258"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe Mrc1-Nterm-Mcm2-NTD-Mcm6-NTD-Swi1-NTD",
+        "external_id": "ma-dm-hisrep-267",
+        "xref_config_key": "ModelArchive"
+      }
+    ],
+    "SPAC1B2.05": [
+      {
+        "xref_config_key": "ModelArchive",
+        "external_id": "ma-dm-hisrep-011",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe H3.1-H4_tetramer and MCM5"
+      },
+      {
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe CENPA-H4_tetramer and MCM5",
+        "external_id": "ma-dm-hisrep-041",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-208",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe SPT16 and MCM5",
+        "xref_config_key": "ModelArchive"
+      },
+      {
+        "external_id": "ma-dm-hisrep-238",
+        "title": "AlphaFold2-Multimer predicted structure of S. pombe POB3 and MCM5",
+        "xref_config_key": "ModelArchive"
+      }
+    ]
+  }
+}
