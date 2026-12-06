@@ -5480,5 +5480,18 @@
     "link_label": "Publication record in PomBase ...",
     "date_added": "2026-11-03",
     "show_on_front_page": true
-}
+},
+  {
+    "title": "Coronas-Serna et al, 2026",
+    "title_link": null,
+    "panel_type": "spotlight",
+    "head_image": [
+        "spotlight/2026-12-06-PMID42838050.png"
+    ],
+    "content": "PAK-family kinases promote cell fusion irreversibility by preventing cell-wall repair.\n\nOriginally published in <a href='https://doi.org/10.1016/j.cub.2026.09.033'>Curr Biol</a>.",
+    "reference_id": "PMID:42838050 ",
+    "link_label": "Publication record in PomBase ...",
+    "date_added": "2026-12-06",
+    "show_on_front_page": true
+},
 ]
