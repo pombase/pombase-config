@@ -5558,5 +5558,18 @@
     "link_label": "Publication record in PomBase ...",
     "date_added": "2026-12-11",
     "show_on_front_page": true
+},
+{
+    "title": "Yun et al, 2026",
+    "title_link": null,
+    "panel_type": "spotlight",
+    "head_image": [
+        "spotlight/2026-12-12-PMID42976865.png"
+    ],
+    "content": "A TORC1-regulated H3K4me reader preserves promoter chromatin stability, and its degradation promotes meiotic remodeling.\n\nOriginally published in <a href='https://doi.org/10.1016/j.molcel.2026.10.013'>Mol Cell</a>.",
+    "reference_id": "PMID:42976865",
+    "link_label": "Publication record in PomBase ...",
+    "date_added": "2026-12-12",
+    "show_on_front_page": true
 }
 ]
