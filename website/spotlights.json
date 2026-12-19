@@ -5493,5 +5493,83 @@
     "link_label": "Publication record in PomBase ...",
     "date_added": "2026-12-06",
     "show_on_front_page": true
+},
+{
+    "title": "Sarkar et al, 2026",
+    "title_link": null,
+    "panel_type": "spotlight",
+    "head_image": [
+        "spotlight/2026-12-11-PMID41339091.png"
+    ],
+    "content": "Fission yeast Tpt1 is composed of tandem RNA 2'-phosphotransferase and Yae1 domains, both of which are essential for viability.\n\nOriginally published in <a href='https://doi.org/10.1261/rna.080827.125'>RNA</a>.",
+    "reference_id": "PMID:41339091",
+    "link_label": "Publication record in PomBase ...",
+    "date_added": "2026-12-11",
+    "show_on_front_page": true
+},
+{
+    "title": "Kӧvér et al, 2026",
+    "title_link": null,
+    "panel_type": "spotlight",
+    "head_image": [
+        "spotlight/2026-12-11-PMID41790804.png"
+    ],
+    "content": "Genetic and environmental determinants of multicellular-like phenotypes in fission yeast.\n\nOriginally published in <a href='https://doi.org/10.1093/genetics/iyag064'>Genetics</a>.",
+    "reference_id": "PMID:41790804",
+    "link_label": "Publication record in PomBase ...",
+    "date_added": "2026-12-11",
+    "show_on_front_page": true
+},
+{
+    "title": "Vahsen et al, 2026",
+    "title_link": null,
+    "panel_type": "spotlight",
+    "head_image": [
+        "spotlight/2026-12-11-PMID41797432.png"
+    ],
+    "content": "The Hemoprotein Hhy1 Promotes Heme-Dependent Catalase Activity of Ctt1.\n\nOriginally published in <a href='https://doi.org/10.1111/mmi.70062'>Mol Microbiol</a>.",
+    "reference_id": "PMID:41797432",
+    "link_label": "Publication record in PomBase ...",
+    "date_added": "2026-12-11",
+    "show_on_front_page": true
+},
+{
+    "title": "Liu et al, 2026",
+    "title_link": null,
+    "panel_type": "spotlight",
+    "head_image": [
+        "spotlight/2026-12-11-PMID42435345.png"
+    ],
+    "content": "Class II HDAC Clr3-mediated H2B deacetylation promotes DNA damage and replication stress response in Schizosaccharomyces pombe.\n\nOriginally published in <a href='https://doi.org/10.1002/1873-3468.70410'>FEBS Lett</a>.",
+    "reference_id": "PMID:42435345",
+    "link_label": "Publication record in PomBase ...",
+    "date_added": "2026-12-11",
+    "show_on_front_page": true
+},
+{
+    "title": "Noly et al, 2026",
+    "title_link": null,
+    "panel_type": "spotlight",
+    "head_image": [
+        "spotlight/2026-12-11-PMID42709419.png"
+    ],
+    "content": "Evolutionary diversification of invertase paralogs couples carbon metabolism and sexual reproduction in fission yeasts.\n\nOriginally published in <a href='https://doi.org/10.1093/molbev/msag233'>Mol Biol Evol</a>.",
+    "reference_id": "PMID:42709419",
+    "link_label": "Publication record in PomBase ...",
+    "date_added": "2026-12-11",
+    "show_on_front_page": true
+},
+{
+    "title": "Yun et al, 2026",
+    "title_link": null,
+    "panel_type": "spotlight",
+    "head_image": [
+        "spotlight/2026-12-12-PMID42976865.png"
+    ],
+    "content": "A TORC1-regulated H3K4me reader preserves promoter chromatin stability, and its degradation promotes meiotic remodeling.\n\nOriginally published in <a href='https://doi.org/10.1016/j.molcel.2026.10.013'>Mol Cell</a>.",
+    "reference_id": "PMID:42976865",
+    "link_label": "Publication record in PomBase ...",
+    "date_added": "2026-12-12",
+    "show_on_front_page": true
 }
 ]
