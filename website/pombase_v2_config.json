@@ -2748,12 +2748,6 @@
         },
         {
             "rel_name": "has_input",
-            "if_descendant_of": "GO:0003824",
-            "display_name": "has substrate",
-            "reciprocal_display": "substrate of"
-        },
-        {
-            "rel_name": "has_input",
             "if_descendant_of": "GO:0006810",
             "display_name": "transports",
             "reciprocal_display": "transported by"
@@ -2960,6 +2954,12 @@
             "if_descendant_of": "GO:0000981",
             "display_name": "regulates transcription of",
             "reciprocal_display": "transcription regulated by"
+        },
+        {
+            "rel_name": "has_input",
+            "if_descendant_of": "GO:0003824",
+            "display_name": "has substrate",
+            "reciprocal_display": "substrate of"
         }
     ],
     "extension_relation_order": {
